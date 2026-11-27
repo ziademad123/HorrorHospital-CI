@@ -34,7 +34,7 @@ jobs:
       - name: Start the engine container
         run: |
           docker run -d --name unreal -v "$GITHUB_WORKSPACE:/workspace/checkout" "$UE_IMAGE" sleep infinity
-          docker exec unreal bash -c "sudo chown -R $(id -u):$(id -g) /home/ue4/UnrealEngine /workspace/checkout"
+          docker exec unreal bash -c "sudo chown -R $(id -u):$(id -g) /home/ue4 /workspace/checkout"
 
       - name: Compile the game code
         run: |
