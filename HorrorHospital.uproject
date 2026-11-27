@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.5",
+	"Category": "",
+	"Description": "Al-Rahma Hospital horror game - compile check project",
+	"Modules": [
+		{
+			"Name": "HorrorHospital",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
